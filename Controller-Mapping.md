@@ -1,12 +1,20 @@
 # Variable Definitions
 
-## `int sensitivity`
+## sensitivity
+
+```c++
+ int sensitivity
+```
  
-    Should be named deadzone because that's what it acts like.
+Should be named deadzone because that's what it acts like.
 
-## `controller mainController` 
+## mainController
 
-    definitition of the controller.
+```c++
+  controller mainController
+``` 
+
+definitition of the controller.
 
 # Function Definitions
 
