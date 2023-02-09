@@ -1,0 +1,1 @@
+For more detailed definitions check out [contoller-mapping.cpp](https://github.com/Singhzing-kid1/Fresh-Soup/blob/main/blueAlliance/src/controller-mapping.cpp)
