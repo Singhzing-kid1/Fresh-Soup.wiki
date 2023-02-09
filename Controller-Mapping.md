@@ -1,1 +1,12 @@
-# ooga booga
+# Variable Definitions
+
+ - `int sensitivity`. Should be named deadzone because that's what it acts like.
+ - `controller mainController` definitition of the controller.
+
+# Function Definitions
+
+```c++
+ bool axisCheck(int threshold, vex::controller::axis axis){...}
+```
+
+This function here takes in a threshold value and an vex controller joystick axis. It checks if the axis position is greater than the postive threshold value or less than the negative threshold value. if that is so it returns true, if not it returns false.
