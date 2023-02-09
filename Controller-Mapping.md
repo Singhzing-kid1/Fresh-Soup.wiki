@@ -1,9 +1,16 @@
 # Variable Definitions
 
- - `int sensitivity`. Should be named deadzone because that's what it acts like.
- - `controller mainController` definitition of the controller.
+## `int sensitivity`
+ 
+    Should be named deadzone because that's what it acts like.
+
+## `controller mainController` 
+
+    definitition of the controller.
 
 # Function Definitions
+
+## axisCheck
 
 ```c++
  bool axisCheck(int threshold, vex::controller::axis axis){...}
