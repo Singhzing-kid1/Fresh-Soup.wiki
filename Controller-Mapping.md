@@ -28,4 +28,4 @@ This function here takes in a threshold value and an vex controller joystick axi
 
 ---
 
-full definitions and values at [contoller-mapping.cpp](https://github.com/Singhzing-kid1/Fresh-Soup/blob/main/blueAlliance/src/controller-mapping.cpp)
+full definitions and values in [contoller-mapping.cpp](https://github.com/Singhzing-kid1/Fresh-Soup/blob/main/blueAlliance/src/controller-mapping.cpp)
