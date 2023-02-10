@@ -30,3 +30,20 @@ vex::motor_group rightMotors
 ```
 groups motors 4, 5, and 6.
 
+# Function Definition
+
+## leftDrive
+
+```c++
+void leftDrive(double speed){...}
+```
+takes in a double for speed and moves the motors in the `leftMotors` motor group by that speed.
+
+## rightDrive
+
+```c++
+void rightDrive(double speed){...}
+```
+takes in a double for speed and move the motors in the `rightMotors` motor group by that speed.
+
+
