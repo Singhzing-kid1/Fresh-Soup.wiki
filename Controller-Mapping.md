@@ -26,4 +26,4 @@ definitition of the controller.
 
 This function here takes in a threshold value and an vex controller joystick axis. It checks if the axis position is greater than the postive threshold value or less than the negative threshold value. if that is so it returns true, if not it returns false.
 
-#### full definitions and values at [contoller-mapping.cpp](https://github.com/Singhzing-kid1/Fresh-Soup/blob/main/blueAlliance/src/controller-mapping.cpp)
+full definitions and values at [contoller-mapping.cpp](https://github.com/Singhzing-kid1/Fresh-Soup/blob/main/blueAlliance/src/controller-mapping.cpp)
