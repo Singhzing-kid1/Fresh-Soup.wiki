@@ -46,4 +46,8 @@ void rightDrive(double speed){...}
 ```
 takes in a double for speed and move the motors in the `rightMotors` motor group by that speed.
 
+---
+
+full definitions and values in [drive-train.cpp](https://github.com/Singhzing-kid1/Fresh-Soup/blob/main/blueAlliance/src/drive-train.cpp)
+
 
